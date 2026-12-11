@@ -1,10 +1,10 @@
- RunMainPage←{
+ RunDemo←{
 
      ⎕THIS.A←#.Abacus.Main
      z←#.Abacus.Main.Init 0
      a←A.NewApplication 0
      a.Name←'Wiz'
-     a.OnBuild←'#.FMTWizard.BuildMainPage'
+     a.OnBuild←'#.FMTWizard.BuildDemo'
      d←a A.StartDesktopApplication 0
      d
  }
