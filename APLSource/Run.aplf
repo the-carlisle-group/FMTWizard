@@ -1,4 +1,6 @@
  Run←{
+     ⍝ ⍺ ←→ the document
+     ⍝ ⍵ ←→ format string, ?
      ⎕←'Button Pressed!'
 
 
@@ -6,7 +8,7 @@
      fs sn←⍵
 
 
-
+     ⍝ extract the code below into a new function called build
      gg←'UserInput'A.NumberInput.New'Input your Number'
      gg.OnChange←A.FQP'Response'
 
@@ -75,6 +77,8 @@
      content←gg,xx,yy,u
 
      db←A.DialogBox.New'FormatWizard' ''content('OnClick'(A.FQP'OnClick'))
+     ⍝ all code above gets put into a sub function called build form
+
      _←d A.ShowModal db
 
 
