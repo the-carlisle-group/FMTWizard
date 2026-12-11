@@ -12,7 +12,8 @@
 
      s.Decimals←{⊃⍎((1+⍵⍳'.')↓⍵),' 0'}fs
      s.Columnwidth←1⊃⍴fs ⎕FMT 2
-    ⍝  ov.Scale
+     s.Scale←((1+fs⍳'K')↓fs)∊⎕D
+
 
      s
 
